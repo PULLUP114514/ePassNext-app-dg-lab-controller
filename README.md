@@ -59,4 +59,4 @@ make -j16 deploy
 
 ## 协议来源
 
-独立开发，依据 DG-LAB 的[蓝牙协议仓库](https://github.com/dungeonlab-open/dglab-bluetooth-protocol)及随项目提供的 [V3 中文协议](protocol-doc/dglab-bluetooth-protocol/coyote/v3/README_CN.md)实现。协议文档采用 [CC BY 4.0](protocol-doc/dglab-bluetooth-protocol/LICENSE)。应用代码沿用 [MIT 许可证](LICENSE)。
+独立开发，依据 DG-LAB 的[蓝牙协议仓库](https://github.com/dungeonlab-open/dglab-bluetooth-protocol)实现。协议文档采用 [CC BY 4.0](protocol-doc/dglab-bluetooth-protocol/LICENSE)。应用代码沿用 [MIT 许可证](LICENSE)。
