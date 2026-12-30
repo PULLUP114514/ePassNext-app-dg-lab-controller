@@ -15,12 +15,10 @@ ePass Next 的独立前台应用，通过板载 ESP32-C3 独立控制郊狼 V3 �
 
 ## 构建和安装
 
-需要包含 `epass-app` 的 srgncity D1s SDK、支持 SPI 操作 10 的 BMC 和提供 `/dev/epass-bmc-hci` 的 Linux 内核。菜单使用纯色背景，无需读取 DRM 应用的图片资源。进入应用目录后在 zsh 中执行以下命令。独立 SDK 用户可以用 SDK 的 `environment-setup` 代替 `gobr2`。
+需要包含 `epass-app` 的 srgncity D1s SDK、支持 SPI 操作 10 的 BMC 和提供 `/dev/epass-bmc-hci` 的 Linux 内核。菜单使用纯色背景，无需读取 DRM 应用的图片资源。。
 
 ```sh
 make -j16 test
-source ~/.zshrc
-gobr2
 make -j16 package
 ```
 
