@@ -1,0 +1,6 @@
+/build/
+/dist/
+/app.local.mk
+__pycache__/
+/.vscode
+/protocol-doc
